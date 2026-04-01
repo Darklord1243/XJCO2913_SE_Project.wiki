@@ -1,52 +1,44 @@
-# Sprint [X] Meeting Records
+# Meeting Records
 
 ## 1. Sprint Planning Meeting
-**Date:** YYYY-MM-DD | **Time:** HH:MM | **Duration:** [e.g., 45 mins]
-**Scrum Master:** [Name]
-
-### Attendance
-- [ ] Siyuan Jiang (Chair)
-- [ ] Jiahui Zeng (Plant)
-- [ ] Yuhao Lin (Monitor/Evaluator)
-- [ ] Haozhe Peng (Company Worker)
-*Absences/Apologies: [List any and reasons]*
+- **Date:** 2026-03-15
+- **Time:** 14:00
+- **Duration:** 60 mins
+- **Scrum Master:** Siyuan Jiang
+- **Attendance:** Siyuan (Chair), Jiahui (Plant), Yuhao (Monitor/Evaluator), Haozhe (Company Worker)
 
 ### Agenda & Outcomes
-1. **Backlog Selection:** Agreed to implement IDs [X, Y, Z] for the Sprint MVP.
-2. **Task Allocation:**
-   - [Name]: [Task 1 - GitHub Issue #]
-   - [Name]: [Task 2 - GitHub Issue #]
-3. **Clarifications Needed from PO:** [List any questions for the Product Owner]
+- **Stack Decision (Conflict Resolution):** Discussed initial proposal for Python/Flask. Decided to officially ban Python/Flask for this project to ensure a unified full-stack JavaScript environment (React/Node) that better aligns with the module's client-server expectations and prevents context-switching.
+- **Backlog Selection:** Agreed to implement IDs 1, 4, 16, and 17.
+- **Task Allocation:** Haozhe (Backend Auth/Scooter Logic), Yuhao (Architecture, Database, Frontend Integration), Jiahui (UI/UX Design), Siyuan (Project Management).
 
----
+## 2. Status Meeting 1
+- **Date:** 2026-03-20
+- **Attendance:** All present.
 
-## 2. Status Meetings (Max 15 Minutes)
+### Agenda & Outcomes
+- **What was done:** Database schema drafted. Backend validation logic written.
+- **What is next:** Connect frontend UI to backend APIs.
+- **Blockers/Issues:** Discovered siloed working. Developed the frontend using Vanilla JS/HTML locally instead of the agreed-upon React stack in the shared repository.
 
-### Status Meeting 1
-**Date:** YYYY-MM-DD
-**Attendance:** Siyuan (Y), Jiahui (Y), Yuhao (Y), Haozhe (Y)
-* **What was done:** [Brief summary]
-* **What is next:** [Brief summary]
-* **Blockers/Issues:** [List technical challenges or dependencies]
+## 3. Status Meeting 2
+- **Date:** 2026-03-25
+- **Attendance:** All present.
 
-### Status Meeting 2
-**Date:** YYYY-MM-DD
-**Attendance:** Siyuan (Y), Jiahui (Y), Yuhao (Y), Haozhe (Y)
-* **What was done:** [Brief summary]
-* **What is next:** [Brief summary]
-* **Blockers/Issues:** [List technical challenges or dependencies]
+### Agenda & Outcomes
+- **What was done:** Extracted backend logic into modular Express routes.
+- **What is next:** Complete React translation.
+- **Blockers/Issues:** Resolving CORS errors between Vite (Port 5173) and Express (Port 3000). Successfully mapped Vanilla JS DOM logic into React useState hooks.
 
----
-
-## 3. Sprint Review & Retrospective
-**Date:** YYYY-MM-DD | **Time:** HH:MM
-**Attendance:** Siyuan (Y), Jiahui (Y), Yuhao (Y), Haozhe (Y)
+## 4. Sprint Review & Retrospective
+- **Date:** 2026-03-30
+- **Time:** 15:00
+- **Attendance:** All present.
 
 ### Review (Product)
-- **MVP Demo:** Successfully demonstrated IDs [X, Y] to the PO/Peers.
-- **Feedback Received:** [Note feedback from PO or peer groups]
+- Successfully demoed user registration, dynamic scooter pricing (ID 4), and fleet availability (ID 17) to the team.
 
-### Retrospective (Process & Team Management)
-- **What went well:** [e.g., Version control usage, communication]
-- **Conflict/Challenges:** [Apply blameless conflict-resolution protocol here]
-- **Action Items for Next Sprint:** [e.g., Improve testing coverage, adjust time management]
+### Retrospective (Process)
+- **What went well:** Excellent backend validation logic; API contract was strictly followed.
+- **Conflict/Challenges:** The 'ZIP file' workflow caused severe integration delays and violated our architectural plan.
+- **Action Items:** Enforced strict Git rules: No offline ZIP sharing. All code must be pushed to feature branches and merged via Pull Requests. Mandatory formatting checks (`npm run format`) before committing.
