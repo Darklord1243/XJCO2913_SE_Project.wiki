@@ -42,3 +42,26 @@
 - **What went well:** Excellent backend validation logic; API contract was strictly followed.
 - **Conflict/Challenges:** The 'ZIP file' workflow caused severe integration delays and violated our architectural plan.
 - **Action Items:** Enforced strict Git rules: No offline ZIP sharing. All code must be pushed to feature branches and merged via Pull Requests. Mandatory formatting checks (`npm run format`) before committing.
+
+## Sprint 2 Meeting Records
+
+### 1. Sprint Planning Meeting
+**Date:** 2026-04-03 | **Time:** 14:00 | **Duration:** 45 mins | **Scrum Master:** Siyuan Jiang
+**Attendance:** Siyuan (Chair), Jiahui (Plant), Yuhao (Monitor/Evaluator), Haozhe (Company Worker)
+**Agenda & Outcomes:**
+- **Target Backlog:** IDs 5, 6, 8, 10.
+- **Architecture Plan:** Discussed need for atomic database transactions for bookings. 
+- **Task Allocation:** Haozhe assigned to backend booking logic and initial frontend hookup. Yuhao assigned to architectural review and final React integration.
+
+### 2. Status Meeting 1 & Code Review
+**Date:** 2026-04-08 | **Attendance:** All present.
+- **What was done:** Haozhe completed initial booking algorithms and payment simulation.
+- **Blockers/Issues (Conflict):** Discovered a recurring version control violation. A team member submitted work via an offline ZIP file instead of using Git feature branches.
+- **Resolution:** A strict team intervention was held. The Monitor/Evaluator (Yuhao) intercepted the ZIP file, manually integrated the code into a `feature/sprint2-integration` branch, and enforced a final architectural review using AI tools to ensure SQLite transactions were properly formatted before merging. Re-established the zero-tolerance policy for offline file sharing.
+
+### 3. Sprint Review & Retrospective
+**Date:** 2026-04-11 | **Attendance:** All present.
+- **Review (Product):** Successfully demoed the end-to-end booking flow. The mock payment processes correctly, and the "My Bookings" dashboard dynamically fetches data via the new `GET /api/bookings/me` route.
+- **Retrospective:**
+  - *What went well:* The business logic for price calculation and payment simulation was robust.
+  - *Action Items:* All future work *must* be pushed to GitHub to prevent integration bottlenecks.
